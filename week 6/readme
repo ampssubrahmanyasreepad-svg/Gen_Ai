@@ -1,1 +1,68 @@
+# WEEK 7 – INSPECT NEXT TOKEN PROBABILITIES
 
+## 1. Introduction
+This experiment demonstrates how Large Language Models predict the next token based on an input sentence and calculate probabilities for possible predictions using GPT-2.
+
+## 2. Objectives
+- Understand next-token prediction.
+- Load the GPT-2 pre-trained model.
+- Perform text tokenization.
+- Extract logits from model outputs.
+- Convert logits into probabilities using Softmax.
+- Display the top 5 token predictions.
+
+## 3. Technologies Used
+- Python
+- PyTorch
+- Hugging Face Transformers
+- Hugging Face Hub
+- GPT-2
+- python-dotenv
+
+## 4. Project Structure
+```text
+week-7/
+├── main.py
+├── local_model.py
+├── huggingface.py
+├── requirements.txt
+├── .env
+└── .gitignore
+```
+
+## 5. Installation
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## 6. Execution
+Run the programs separately:
+
+```bash
+python main.py
+python local_model.py
+python huggingface.py
+```
+
+## 7. Working Procedure
+1. Import the required libraries.
+2. Load the GPT-2 model and tokenizer.
+3. Provide an input sentence.
+4. Convert text into token IDs.
+5. Pass input tokens to the model.
+6. Extract logits for the next token.
+7. Apply Softmax to calculate probabilities.
+8. Select the top 5 predictions using Top-K.
+9. Display tokens and their probabilities.
+
+## 8. Expected Output
+- Input sentence.
+- Generated next token.
+- Top 5 next-token predictions.
+- Probability of each token.
+- Experiment completion message.
+
+## 9. Conclusion
+This experiment demonstrates how GPT-2 predicts the next token using tokenization, logits, Softmax and Top-K selection. It also helps understand local model execution and Hugging Face Inference API usage.
